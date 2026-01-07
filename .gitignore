@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+venv/
+.env
+
+# GCP
+*.json
+
+# OS
+.DS_Store
+Thumbs.db
